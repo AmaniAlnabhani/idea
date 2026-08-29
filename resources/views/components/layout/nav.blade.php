@@ -4,10 +4,14 @@
 
        <div>
 
-        <a href="">Idea</a>
+        <a href="/">
+            <img src="/images/logo.svg" alt="Logo"  width="50" height="50" class="object-contain">
+        </a>
        </div>
-       <div>
-        right side
+       <div class="flex gap-x-5 items-center">
+         <a href="/register" class="ml-4 text-sm font-medium text-foreground/80 hover:text-foreground transition">Register</a>
+
+        <a href="/login" class=" btn  ">Login</a>
        </div>
     </div>
 </nav>
