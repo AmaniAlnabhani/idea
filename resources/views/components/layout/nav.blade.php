@@ -11,7 +11,7 @@
        <div class="flex gap-x-5 items-center">
          <a href="/register" class="ml-4 text-sm font-medium text-foreground/80 hover:text-foreground transition">Register</a>
 
-        <a href="/login" class=" btn  ">Login</a>
+        <a href="/login" class="btn">Login</a>
        </div>
     </div>
 </nav>
